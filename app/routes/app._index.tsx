@@ -1,4 +1,4 @@
-  import { useEffect } from "react";
+import { useEffect } from "react";
 import type { ActionFunctionArgs, LoaderFunctionArgs } from "@remix-run/node";
 import { json } from "@remix-run/node";
 import { useFetcher } from "@remix-run/react";
@@ -125,7 +125,8 @@ export default function Index() {
               <BlockStack gap="500">
                 <BlockStack gap="200">
                   <Text as="h2" variant="headingMd">
-                    Congrats on creating a new Shopify app 🎉
+                    Congrats on creating a new Shopify app 🎉 || Hello ITs AMAN
+                    HERE!!! ||
                   </Text>
                   <Text variant="bodyMd" as="p">
                     This embedded app template uses{" "}
